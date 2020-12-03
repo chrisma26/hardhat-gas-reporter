@@ -10,9 +10,4 @@ describe("Truffle plugin", function() {
   it("default", async function() {
     await this.env.run(TASK_TEST, { testFiles: [] });
   });
-
-  // There's a cacheing problem here probably....test runs ok alone.
-  /*it("using option - onlyCalledMethods: false", async function() {
-    await this.env.run(TASK_TEST, { testFiles: ["test/etherrouter.js"] });
-  });*/
 });
