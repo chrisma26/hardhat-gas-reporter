@@ -30,6 +30,7 @@ const config: HardhatUserConfig = {
     excludeContracts: ["EtherRouter/EtherRouter.sol"],
     showMethodSig: true,
     enabled: true,
+    darkMode: true
   }
 };
 
