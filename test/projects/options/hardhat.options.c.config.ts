@@ -1,3 +1,9 @@
+/**
+ * TESTS:
+ * + Markdown format
+ * + L2: Optimism
+ * + Live market prices in CHF
+ */
 // eslint-disable-next-line import/no-extraneous-dependencies
 import "@nomiclabs/hardhat-ethers";
 import { HardhatUserConfig } from "hardhat/types";
@@ -13,12 +19,10 @@ const config: HardhatUserConfig = {
   gasReporter: {
     currency: "CHF",
     token: "ETH",
-    gasPriceApi: "https://api.etherscan.io/api?module=proxy&action=eth_gasPrice",
     coinmarketcap: process.env.CMC_API_KEY,
     L2: "optimism",
-    L2gasPriceApi: "https://api-optimistic.etherscan.io/api?module=proxy&action=eth_gasPrice",
+    gasPriceApi: "https://api-optimistic.etherscan.io/api?module=proxy&action=eth_gasPrice",
     reportFormat: "markdown",
-    showMethodSig: true,
     enabled: true,
   }
 };
